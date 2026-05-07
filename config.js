@@ -2,7 +2,7 @@ export const config = {
   runtime: "edge",
 };
 
-const VPS_TARGET = "https://vps.lubunet.shop:443";
+const VPS_TARGET = "https://teate.lubunet.shop:443";
 
 export default async function handler(req) {
   const url = new URL(req.url);
